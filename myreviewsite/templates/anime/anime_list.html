@@ -27,7 +27,7 @@
                 <h3 class="text-success h5">{{ranking_anime.name}}</h3>
                 <img src="{{ranking_anime.thumbnail.url}}"  class="img-thumbnail">
                 <h6>評価:{{ranking_anime.avg_score}}点</h6>
-                <a href="{% url 'detail-book' ranking_book.id %}">詳細を見る</a>
+                <a href="{% url 'detail-anime' ranking_anime.id %}">詳細を見る</a>
             </div>
         {%endfor%}
     </div>
